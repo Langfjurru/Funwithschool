@@ -1,16 +1,15 @@
 # Funwithschool
 **Learn. Play. Level up.**
 
-En mobiltilpasset læringsportal for ungdomsskolen, uten brukerkonto eller server.
+Mobiltilpasset læringsportal. MathQuest v2.0 dekker 2.–10. trinn med egne oppgaveverdener, justerbar vanskelighet, 74 trofeer per trinn, dagsmål, prøve, boss, repetisjon og lab.
 
 - `index.html`: hovedportal
-- `MathQuest/index.html`: MathQuest v1.0 for 9. trinn, uendret fra originalen
+- `MathQuest/index.html`: komplett selvstendig HTML-app (ingen eksterne avhengigheter)
+- [Live portal](https://langfjurru.github.io/Funwithschool/)
+- [MathQuest](https://langfjurru.github.io/Funwithschool/MathQuest/)
 
-## Publisering
-Opprett et offentlig repository `Langfjurru/Funwithschool`. Last opp innholdet i denne mappen til rotmappen på `main`. I **Settings → Pages**, velg **Deploy from a branch**, `main` og `/(root)`. Husk å vente på at GitHub Pages har fullført publiseringen.
+## Læreplan
+Oppgavebankene er basert på Udirs MAT01-06. Hvert trinn lenker til sine kompetansemål. Oppgavene er egenproduserte øvingsoppgaver; åpne resonnementer, praktisk arbeid og utforskende prosjekter må også øves utenfor automatisk retting.
 
-Planlagte adresser:
-- https://langfjurru.github.io/Funwithschool/
-- https://langfjurru.github.io/Funwithschool/MathQuest/
-
-MathQuest bruker lagringsnøkkelen `mathquest.v1.profile` i localStorage. På samme nettleser og samme origin bevares tidligere profil. Bruk eksport/import hvis du flytter til en annen enhet eller et annet domene. Ingen spillerdata skal lastes opp til GitHub.
+## Lagring
+Fremgang er separat per elev og klassetrinn. Eksisterende v1-profil beholdes på 9. trinn med den gamle nøkkelen `mathquest.v1.profile`; øvrige profiler og trinn bruker `mathquest.v2.*`. Ingen spillerdata sendes til GitHub. Eksport/import gjelder valgt trinn; v1-eksport importeres til 9. trinn. Bruk eksport ved bytte av nettleser/enhet.
